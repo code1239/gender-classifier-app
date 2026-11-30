@@ -1,0 +1,35 @@
+{
+  "app": { "name": "Appearance Estimator" },
+  "nav": { "language": "Language" },
+  "analyze": {
+    "title": "Photo analysis",
+    "intro": "Upload a photo and get an appearance-based estimate for each face.",
+    "loadStage": {
+      "detector": "Downloading face detection model…",
+      "classifier": "Downloading classification model…"
+    },
+    "errors": {
+      "type": "Only JPG, PNG or WEBP files are supported.",
+      "size": "The file can be at most 10 MB.",
+      "decode": "The photo could not be processed. Please try another file.",
+      "model": "The model could not be loaded. Refresh the page and try again."
+    },
+    "dropzone": "Drag a photo here",
+    "dropzoneHint": "JPG, PNG or WEBP — up to 10 MB",
+    "browse": "Choose file",
+    "previewAlt": "Uploaded photo",
+    "analyzing": "Analyzing…",
+    "noFace": "No face was detected in this photo.",
+    "faceCount": "{{n}} face(s) detected",
+    "disclaimer": "This result is only an appearance-based estimate. It does not determine a person's gender identity and may be wrong. The photo never leaves your device.",
+    "newPhoto": "New photo"
+  },
+  "face": {
+    "number": "Face {{number}}",
+    "label": { "female": "Female", "male": "Male", "uncertain": "Not sure" },
+    "female": "Female",
+    "male": "Male",
+    "detection": "Face detection confidence",
+    "uncertainNote": "The model is not confident enough about this face; the result may not be reliable."
+  }
+}

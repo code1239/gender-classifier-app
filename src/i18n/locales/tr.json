@@ -1,0 +1,35 @@
+{
+  "app": { "name": "Görünüş Tahmini" },
+  "nav": { "language": "Dil" },
+  "analyze": {
+    "title": "Fotoğraf analizi",
+    "intro": "Bir fotoğraf yükleyin; her yüz için görünüşe dayalı bir tahmin gösterilir.",
+    "loadStage": {
+      "detector": "Yüz tespit modeli indiriliyor…",
+      "classifier": "Sınıflandırma modeli indiriliyor…"
+    },
+    "errors": {
+      "type": "Yalnızca JPG, PNG veya WEBP dosyaları desteklenir.",
+      "size": "Dosya en fazla 10 MB olabilir.",
+      "decode": "Fotoğraf işlenemedi. Lütfen başka bir dosya deneyin.",
+      "model": "Model yüklenemedi. Sayfayı yenileyip tekrar deneyin."
+    },
+    "dropzone": "Fotoğrafı buraya sürükleyin",
+    "dropzoneHint": "JPG, PNG veya WEBP — en fazla 10 MB",
+    "browse": "Dosya seç",
+    "previewAlt": "Yüklenen fotoğraf",
+    "analyzing": "Analiz ediliyor…",
+    "noFace": "Fotoğrafta yüz tespit edilemedi.",
+    "faceCount": "{{n}} yüz tespit edildi",
+    "disclaimer": "Bu sonuç yalnızca görünüşe dayalı bir tahmindir. Kişinin cinsiyet kimliğini belirlemez ve hata içerebilir. Fotoğraf cihazınızdan çıkmaz.",
+    "newPhoto": "Yeni fotoğraf"
+  },
+  "face": {
+    "number": "Yüz {{number}}",
+    "label": { "female": "Kadın", "male": "Erkek", "uncertain": "Emin değilim" },
+    "female": "Kadın",
+    "male": "Erkek",
+    "detection": "Yüz tespit güveni",
+    "uncertainNote": "Model bu yüz için yeterince emin değil; sonuç güvenilir olmayabilir."
+  }
+}
