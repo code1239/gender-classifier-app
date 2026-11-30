@@ -2,6 +2,8 @@
 
 **Privacy-first, in-browser face analysis.** Upload a photo and every face in it is detected, aligned and classified with an appearance-based female / male estimate — entirely on your device. The photo is never uploaded anywhere.
 
+**Live demo → [gender-classifier-app.vercel.app](https://gender-classifier-app.vercel.app)**
+
 ![Result view with four detected faces](docs/screenshots/result-en.png)
 
 <p align="center">
