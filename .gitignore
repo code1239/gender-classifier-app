@@ -32,3 +32,6 @@ dist-ssr
 # downloaded/generated assets
 public/models/
 public/ort/
+
+.vercel
+.env*
